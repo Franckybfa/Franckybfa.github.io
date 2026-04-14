@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2ecc71, #e74c3c);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2em;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #2ecc71;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #2ecc71;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #27ae60;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ton Nom</h1>
+    <p>Étudiant en cybersécurité | Développeur Web</p>
+</header>
+
+<nav>
+    <a href="#about">À propos</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>À propos de moi</h2>
+    <p>
+        Je suis étudiant en cybersécurité passionné par le développement web,
+        les réseaux et la sécurité informatique. J'aime créer des projets concrets
+        et résoudre des problèmes techniques.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Mes Projets</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Gestionnaire de mots de passe</h3>
+            <p>Application Java sécurisée avec gestion des logs.</p>
+            <a href="#" class="btn">Voir</a>
+        </div>
+
+        <div class="card">
+            <h3>Sniffer réseau</h3>
+            <p>Analyse du trafic réseau en Python.</p>
+            <a href="#" class="btn">Voir</a>
+        </div>
+
+        <div class="card">
+            <h3>Site web PHP</h3>
+            <p>Système d'inscription et connexion utilisateur.</p>
+            <a href="#" class="btn">Voir</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email : tonemail@example.com</p>
+    <p>LinkedIn : ton profil</p>
+</section>
+
+<footer>
+    <p>© 2026 - Mon Portfolio</p>
+</footer>
+
+</body>
+</html>
